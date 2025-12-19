@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rental Nest | Your Room, Your Choice</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    header {
+      background: #1E3D59;
+      color: white;
+      padding: 15px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #F5C518;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 90vh;
+      background: linear-gradient(rgba(30, 61, 89, 0.7), rgba(30, 61, 89, 0.7)),
+                  url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c") no-repeat center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 50px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 700px;
+      margin-bottom: 30px;
+    }
+
+    .hero button {
+      background: #F5C518;
+      border: none;
+      padding: 14px 35px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #1E3D59;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .hero button:hover {
+      background: #d4a812;
+    }
+
+    /* Highlights Section */
+    .highlights {
+      padding: 60px 80px;
+      background: white;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .highlight {
+      background: #f2f8fb;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      text-align: center;
+    }
+
+    .highlight:hover {
+      transform: translateY(-8px);
+    }
+
+    .highlight h3 {
+      margin-bottom: 10px;
+      color: #1E3D59;
+    }
+
+    /* About Section */
+    .about {
+      padding: 70px 60px;
+      background: #f7f7f7;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #1E3D59;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 18px;
+      color: #555;
+    }
+
+    /* Footer */
+    footer {
+      background: #1E3D59;
+      color: white;
+      padding: 25px;
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    footer p {
+      margin-bottom: 8px;
+    }
+
+    footer a {
+      color: #F5C518;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1>Rental Nest</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Browse Rooms</a></li>
+        <li><a href="login.html">List Property</a></li>
+        <li><a href="about.jsp">About</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Find Your Room with Ease</h2>
+    <p>Rental Nest helps students and professionals discover affordable, verified rooms near colleges and workplaces. Safe. Trusted. Convenient.</p>
+    <button>Explore Rooms</button>
+  </section>
+
+  <!-- Highlights -->
+  <section class="highlights">
+    <div class="highlight">
+      <h3>✔ Verified Rooms</h3>
+      <p>All properties are verified for safety, trust, and authenticity.</p>
+    </div>
+    <div class="highlight">
+      <h3>✔ Smart Search</h3>
+      <p>Filter by price, amenities, and location to find the right fit.</p>
+    </div>
+    <div class="highlight">
+      <h3>✔ Video Tours</h3>
+      <p>View photos and videos before booking your room online.</p>
+    </div>
+    <div class="highlight">
+      <h3>✔ Student-Friendly</h3>
+      <p>Special discounts and affordable options for students.</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <h2>Why Rental Nest?</h2>
+    <p>At Rental Nest, we understand the struggles of finding safe, budget-friendly accommodation. That’s why we built a platform that combines verified listings, user reviews, and easy booking to make your search stress-free.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Rental Nest. All rights reserved.</p>
+    <p><a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+  </footer>
+
+</body>
+</html>
